@@ -1,0 +1,6 @@
+@BibliotecaAPI.WebAPI_HostAddress = http://localhost:5075
+
+GET {{BibliotecaAPI.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

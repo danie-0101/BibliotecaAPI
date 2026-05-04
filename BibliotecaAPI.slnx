@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BibliotecaAPI.Application/BibliotecaAPI.Application.csproj" />
+  <Project Path="BibliotecaAPI.Domain/BibliotecaAPI.Domain.csproj" />
+  <Project Path="BibliotecaAPI.Infrastructure/BibliotecaAPI.Infrastructure.csproj" />
+  <Project Path="BibliotecaAPI.WebAPI/BibliotecaAPI.WebAPI.csproj" />
+</Solution>
